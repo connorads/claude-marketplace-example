@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "meeting-notes",
+  "displayName": "Meeting Notes",
+  "version": "1.0.0",
+  "description": "Turn raw meeting notes into clean summaries and tracked action items.",
+  "author": { "name": "Example Maintainer" },
+  "license": "MIT",
+  "keywords": ["meetings", "notes", "summary", "actions"]
+}

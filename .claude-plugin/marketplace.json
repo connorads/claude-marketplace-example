@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "productivity-toolkit",
+  "owner": {
+    "name": "Example Maintainer"
+  },
+  "description": "An example Claude Code plugin marketplace. Three small, domain-neutral productivity plugins, each bundling a couple of skills (one also ships an MCP connector).",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "writing-assistant",
+      "source": "./plugins/writing-assistant",
+      "description": "Proofreading and tone-rewriting skills for any prose.",
+      "category": "productivity",
+      "keywords": ["writing", "editing", "proofread", "tone"]
+    },
+    {
+      "name": "meeting-notes",
+      "source": "./plugins/meeting-notes",
+      "description": "Turn raw meeting notes into clean summaries and tracked action items.",
+      "category": "productivity",
+      "keywords": ["meetings", "notes", "summary", "actions"]
+    },
+    {
+      "name": "task-planner",
+      "source": "./plugins/task-planner",
+      "description": "Break work down and prioritise it, with an optional MCP memory connector for persistence.",
+      "category": "productivity",
+      "keywords": ["tasks", "planning", "prioritisation", "mcp", "connector"]
+    }
+  ]
+}

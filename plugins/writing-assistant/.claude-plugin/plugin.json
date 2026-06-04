@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "writing-assistant",
+  "displayName": "Writing Assistant",
+  "version": "1.0.0",
+  "description": "Proofreading and tone-rewriting skills for any prose.",
+  "author": { "name": "Example Maintainer" },
+  "license": "MIT",
+  "keywords": ["writing", "editing", "proofread", "tone"]
+}

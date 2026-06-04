@@ -1,0 +1,9 @@
+# OS / editor cruft
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Node (only relevant if a plugin's MCP server is developed locally)
+node_modules/
+npm-debug.log*

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "task-planner",
+  "displayName": "Task Planner",
+  "version": "1.0.0",
+  "description": "Break work down and prioritise it, with an optional MCP memory connector for persistence across a session.",
+  "author": { "name": "Example Maintainer" },
+  "license": "MIT",
+  "keywords": ["tasks", "planning", "prioritisation", "mcp", "connector"]
+}
